@@ -645,67 +645,6 @@ wheels = [
 ]
 
 [[package]]
-name = "dat403-riv2025"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "aws-opentelemetry-distro" },
-    { name = "bedrock-agentcore" },
-    { name = "bedrock-agentcore-starter-toolkit" },
-    { name = "boto3" },
-    { name = "chardet" },
-    { name = "langchain" },
-    { name = "langchain-aws" },
-    { name = "langchain-core" },
-    { name = "langchain-mcp-adapters" },
-    { name = "langgraph" },
-    { name = "langgraph-checkpoint-aws" },
-    { name = "langgraph-checkpoint-postgres" },
-    { name = "matplotlib" },
-    { name = "mcp" },
-    { name = "numpy" },
-    { name = "opentelemetry-instrumentation-langchain" },
-    { name = "pandas" },
-    { name = "pip" },
-    { name = "psycopg", extra = ["binary"] },
-    { name = "python-dotenv" },
-    { name = "pyyaml" },
-    { name = "requests" },
-    { name = "strands-agents", extra = ["otel"] },
-    { name = "strands-agents-tools" },
-    { name = "urllib3" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "aws-opentelemetry-distro" },
-    { name = "bedrock-agentcore", specifier = ">=1.8.0" },
-    { name = "bedrock-agentcore-starter-toolkit", specifier = ">=0.3.0" },
-    { name = "boto3", specifier = ">=1.40.67" },
-    { name = "chardet", specifier = ">=3.0.2,<6.0.0" },
-    { name = "langchain", specifier = ">=1.2.0" },
-    { name = "langchain-aws", specifier = ">=0.2.0" },
-    { name = "langchain-core", specifier = ">=1.2.0" },
-    { name = "langchain-mcp-adapters", specifier = ">=0.2.1" },
-    { name = "langgraph", specifier = ">=1.1.0" },
-    { name = "langgraph-checkpoint-aws", specifier = ">=1.0.2" },
-    { name = "langgraph-checkpoint-postgres", specifier = ">=2.0.0" },
-    { name = "matplotlib", specifier = ">=3.7.0" },
-    { name = "mcp", specifier = ">=1.16.0" },
-    { name = "numpy", specifier = ">=1.24.0" },
-    { name = "opentelemetry-instrumentation-langchain" },
-    { name = "pandas", specifier = ">=2.1.0" },
-    { name = "pip", specifier = ">=25.3" },
-    { name = "psycopg", extras = ["binary"], specifier = ">=3.1.0" },
-    { name = "python-dotenv", specifier = ">=1.0.0" },
-    { name = "pyyaml", specifier = ">=6.0" },
-    { name = "requests", specifier = ">=2.32.0" },
-    { name = "strands-agents", extras = ["otel"], specifier = ">=1.38.0" },
-    { name = "strands-agents-tools", specifier = ">=0.5.0" },
-    { name = "urllib3", specifier = ">=1.21.1,<2.4" },
-]
-
-[[package]]
 name = "dill"
 version = "0.4.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1251,7 +1190,7 @@ wheels = [
 
 [[package]]
 name = "langsmith"
-version = "0.8.0"
+version = "0.8.18"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -1261,12 +1200,13 @@ dependencies = [
     { name = "requests" },
     { name = "requests-toolbelt" },
     { name = "uuid-utils" },
+    { name = "websockets" },
     { name = "xxhash" },
     { name = "zstandard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a8/64/95f1f013531395f4e8ed73caeee780f65c7c58fe028cb543f8937b45611b/langsmith-0.8.0.tar.gz", hash = "sha256:59fe5b2a56bbbe14a08aa76691f84b49e8675dd21e11b57d80c6db8c08bac2e3", size = 4432996, upload-time = "2026-04-30T22:13:07.341Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9a/d9/a6681aa9847bbbc5ec21abe20a5e233b94e5edcfe39624db607ac7e8ccb4/langsmith-0.8.18.tar.gz", hash = "sha256:32dde9c0e67e053e0fb738921fc8ced768af7b8fa83d7a0e3fd63597cf8776dd", size = 4526988, upload-time = "2026-06-19T13:12:17.123Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f3/e1/a4be2e696c9473bb53298df398237da5674704d781d4b748ed35aeef592a/langsmith-0.8.0-py3-none-any.whl", hash = "sha256:12cc4bc5622b835a6d841964d6034df3617bdb912dae0c1381fd0a68a9b3a3ef", size = 393268, upload-time = "2026-04-30T22:13:05.56Z" },
+    { url = "https://files.pythonhosted.org/packages/03/70/0e0cc80a3b064c8d6c8d697c3125ed86e39d5a7393ec6dc8b07cb1cf13c4/langsmith-0.8.18-py3-none-any.whl", hash = "sha256:3940183349993faef48e6c7d08e4822ee9cefd906b362d0e3c2d650314d2f282", size = 508108, upload-time = "2026-06-19T13:12:15.348Z" },
 ]
 
 [[package]]
@@ -3346,6 +3286,67 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/9b/ec/7c692cde9125b77e84b307354d4fb705f98b8ccad59a036d5957ca75bfc3/s3transfer-0.17.0.tar.gz", hash = "sha256:9edeb6d1c3c2f89d6050348548834ad8289610d886e5bf7b7207728bd43ce33a", size = 155337, upload-time = "2026-04-29T22:07:36.33Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/87/72/c6c32d2b657fa3dad1de340254e14390b1e334ce38268b7ad51abda3c8c2/s3transfer-0.17.0-py3-none-any.whl", hash = "sha256:ce3801712acf4ad3e89fb9990df97b4972e93f4b3b0004d214be5bce12814c20", size = 86811, upload-time = "2026-04-29T22:07:34.966Z" },
+]
+
+[[package]]
+name = "sample-collaborative-agentic-ai-aurora-bedrock-agentcore"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "aws-opentelemetry-distro" },
+    { name = "bedrock-agentcore" },
+    { name = "bedrock-agentcore-starter-toolkit" },
+    { name = "boto3" },
+    { name = "chardet" },
+    { name = "langchain" },
+    { name = "langchain-aws" },
+    { name = "langchain-core" },
+    { name = "langchain-mcp-adapters" },
+    { name = "langgraph" },
+    { name = "langgraph-checkpoint-aws" },
+    { name = "langgraph-checkpoint-postgres" },
+    { name = "matplotlib" },
+    { name = "mcp" },
+    { name = "numpy" },
+    { name = "opentelemetry-instrumentation-langchain" },
+    { name = "pandas" },
+    { name = "pip" },
+    { name = "psycopg", extra = ["binary"] },
+    { name = "python-dotenv" },
+    { name = "pyyaml" },
+    { name = "requests" },
+    { name = "strands-agents", extra = ["otel"] },
+    { name = "strands-agents-tools" },
+    { name = "urllib3" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "aws-opentelemetry-distro" },
+    { name = "bedrock-agentcore", specifier = ">=1.8.0" },
+    { name = "bedrock-agentcore-starter-toolkit", specifier = ">=0.3.0" },
+    { name = "boto3", specifier = ">=1.40.67" },
+    { name = "chardet", specifier = ">=3.0.2,<6.0.0" },
+    { name = "langchain", specifier = ">=1.2.0" },
+    { name = "langchain-aws", specifier = ">=0.2.0" },
+    { name = "langchain-core", specifier = ">=1.2.0" },
+    { name = "langchain-mcp-adapters", specifier = ">=0.2.1" },
+    { name = "langgraph", specifier = ">=1.1.0" },
+    { name = "langgraph-checkpoint-aws", specifier = ">=1.0.2" },
+    { name = "langgraph-checkpoint-postgres", specifier = ">=2.0.0" },
+    { name = "matplotlib", specifier = ">=3.7.0" },
+    { name = "mcp", specifier = ">=1.16.0" },
+    { name = "numpy", specifier = ">=1.24.0" },
+    { name = "opentelemetry-instrumentation-langchain" },
+    { name = "pandas", specifier = ">=2.1.0" },
+    { name = "pip", specifier = ">=25.3" },
+    { name = "psycopg", extras = ["binary"], specifier = ">=3.1.0" },
+    { name = "python-dotenv", specifier = ">=1.0.0" },
+    { name = "pyyaml", specifier = ">=6.0" },
+    { name = "requests", specifier = ">=2.32.0" },
+    { name = "strands-agents", extras = ["otel"], specifier = ">=1.38.0" },
+    { name = "strands-agents-tools", specifier = ">=0.5.0" },
+    { name = "urllib3", specifier = ">=1.21.1,<2.4" },
 ]
 
 [[package]]
