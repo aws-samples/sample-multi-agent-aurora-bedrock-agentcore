@@ -5,7 +5,7 @@
 # broke chart rendering. Exact pins keep the deployed runtime identical to what
 # the harness ran. See feedback_version_upgrades: deploy what you tested.
 # (bedrock-agentcore-starter-toolkit removed — deploys use the agentcore CLI.)
-bedrock-agentcore==1.8.0
+bedrock-agentcore==1.18.1
 aws-opentelemetry-distro==0.17.0
 strands-agents[otel]==1.38.0
 strands-agents-tools==0.5.2
